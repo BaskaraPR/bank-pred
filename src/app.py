@@ -1,7 +1,11 @@
-from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
+
+st.set_page_config(page_title="UAP ML App", layout="wide")
+
+st.title("Bank Marketing Predictor")
+st.write("A predictor for telemarketing")
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -242,6 +246,31 @@ with info:
     )
 
     st.title(f"{option_i}")
+
+    if option_i == "Random Forest":
+        st.write(
+            "**Random Forest** is an ensemble learning method that builds multiple "
+            "independent decision trees and combines their predictions through majority voting."
+        )
+        st.markdown(
+            """
+            * **Approach:** Bagging (trees trained in parallel on random subsets of data & features)
+            * **Strengths:** Resistant to overfitting, handles non-linear data well, minimal tuning needed
+            * **Limitations:** Larger model file size and slower inference with many trees
+            """
+        )
+    else:
+        st.write(
+            "**XGBoost** (eXtreme Gradient Boosting) is a gradient-boosting algorithm "
+            "that builds decision trees sequentially, where each new tree corrects errors made by previous ones."
+        )
+        st.markdown(
+            """
+            * **Approach:** Gradient Boosting (sequential trees with built-in regularization)
+            * **Strengths:** High accuracy on tabular data, fast, handles missing values natively
+            * **Limitations:** More sensitive to hyperparameter tuning and can overfit if unregularized
+            """
+        )
 
 
 with eva:
