@@ -10,8 +10,8 @@ st.write("A predictor for telemarketing")
 @st.cache_resource
 def load_model(model_name: str):
     paths = {
-        "Random Forest": BASE_DIR / "random_forest_model.pkl",
-        "XGBOOST": BASE_DIR / "xgboost_model.pkl",
+        "Random Forest": "random_forest_model.pkl",
+        "XGBOOST": "xgboost_model.pkl",
     }
     return joblib.load(paths[model_name])
 
