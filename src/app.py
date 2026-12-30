@@ -1,17 +1,14 @@
+from pathlib import Path
 import joblib
-import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="UAP ML App", layout="wide")
-
-st.title("Bank Marketing Predictor")
-st.write("A predictor for telemarketing")
+BASE_DIR = Path(__file__).resolve().parent
 
 @st.cache_resource
 def load_model(model_name: str):
     paths = {
-        "Random Forest": "random_forest_model.pkl",
-        "XGBOOST": "xgboost_model.pkl",
+        "Random Forest": BASE_DIR / "random_forest_model.pkl",
+        "XGBOOST": BASE_DIR / "xgboost_model.pkl",
     }
     return joblib.load(paths[model_name])
 
