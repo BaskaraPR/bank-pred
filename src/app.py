@@ -2,6 +2,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
+import xgboost as xgb
 
 st.set_page_config(page_title="UAP ML App", layout="wide")
 
