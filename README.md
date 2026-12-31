@@ -133,14 +133,16 @@ Because the dataset is heavily imbalanced, **accuracy alone is misleading** (a n
 | **False Negatives (FN)** *(Actual `1`, Predicted `0`)* | 339 | **321** | 
 | **True Positives (TP)** *(Actual `1`, Predicted `1`)* | 589 | **607** | 
 
+### Confusion Matrices
+| Random Forest | XGBoost |
+| :---: | :---: |
+| ![Random Forest Confusion Matrix](assets/random_forest_cm.png) | ![XGBoost Confusion Matrix](assets/xgboost_cm.png) |
+
 ### Learning Curves
-
-*(Ensure the generated `.png` plots are saved in the same directory or update the paths below.)*
-
-| Random Forest | XGBoost | 
-| ----- | ----- | 
-|  |  | 
-|  |  | 
+| Model | Log Loss | Accuracy |
+| :--- | :---: | :---: |
+| **Random Forest** | ![Random Forest Log Loss](assets/random_forest_loss.png) | ![Random Forest Accuracy](assets/random_forest_acc.png) |
+| **XGBoost** | ![XGBoost Log Loss](assets/xgboost_loss.png) | ![XGBoost Accuracy](assets/xgboost_acc.png) |
 
 ### Key Takeaways
 
