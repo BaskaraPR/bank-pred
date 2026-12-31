@@ -27,8 +27,8 @@ Follow these steps to set up the project locally and run the web application or 
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/BaskaraPR/bank-pred.git
+cd bank-pred
 
 ```
 
@@ -149,11 +149,3 @@ Because the dataset is heavily imbalanced, **accuracy alone is misleading** (a n
 * **XGBoost** is slightly more aggressive at capturing potential subscribers: it achieves higher recall (**0.65** vs. **0.63**), successfully identifying **18 more actual subscribers**, at the cost of more false alarms.
 
 * **Recommendation:** Choose **Random Forest** when call-center bandwidth is limited and precision matters most; choose **XGBoost** when maximizing total subscriber capture is the top priority.
-
-## e. Live Demo Link
-
-🚀 **Deployed Web Application:** [Try the Live Demo Here](https://your-live-demo-link.streamlit.app) *(replace with your deployed URL)*
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).
